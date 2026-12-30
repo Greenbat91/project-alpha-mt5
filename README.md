@@ -2,7 +2,7 @@
 
 Two open-source Expert Advisors (trading bots) for MetaTrader 5, written in MQL5. The focus is on readable code and strict risk control, so other people can learn from it, test it and improve it.
 
-**Status:** early stage and still being tested. No profit is claimed or promised.
+**Status:** early stage and still being tested. No profit is claimed or promised. I'm David. I run a food truck and build this bot in my spare time. I've tested it on [demo / live / Strategy Tester] with [EURUSD]. Next I want to improv.
 
 ## The bots
 
