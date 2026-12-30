@@ -1,0 +1,17 @@
+# Compiled MetaTrader files
+*.ex5
+*.ex4
+
+# Logs, tester output and local settings (may contain account details)
+*.log
+*.set
+*.ini
+*.csv
+*.htm
+*.html
+Logs/
+Tester/
+
+# Secrets
+.env
+*.key
